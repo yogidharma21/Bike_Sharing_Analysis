@@ -105,7 +105,7 @@ The dashboard consolidates the notebook's findings into a business-facing view:
 
 Some dashboard views — the per-weekday breakdown, the year-split monthly trend, and the season-level casual/registered table — extend beyond what was explicitly computed in the notebook, but are directionally consistent with the notebook's findings and were built from the same underlying dataset.
 
-*(Add dashboard screenshot here once exported as an image file: `![Bike Sharing Dashboard](images/bike-sharing-dashboard.png)`)*
+![Bike Sharing Dashboard](images/bike-sharing-dashboard.png)
 
 ## Key Findings
 
@@ -150,12 +150,13 @@ Bike_Sharing_Analysis/
 │
 ├── README.md
 ├── Bike_Sharing_Analysis_Revised.ipynb
-└── bike_sharing_cleaned.csv
+├── bike_sharing_cleaned.csv
+└── images/
+    └── bike-sharing-dashboard.png
 ```
 
 **Recommended (not yet present):**
 ```text
-├── images/              # dashboard screenshots, exported charts
 ├── dashboard/            # .pbix file
 └── requirements.txt      # Python dependencies
 ```
